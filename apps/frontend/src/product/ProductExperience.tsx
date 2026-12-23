@@ -10,6 +10,7 @@ import {
 } from "./model";
 import "./product.css";
 import TeiScenario from "./TeiScenario";
+import CopilotPreparation from "./CopilotPreparation";
 
 interface Props {
   configured?: boolean;
@@ -610,6 +611,7 @@ export default function ProductExperience({
                     </a>
                   </aside>
                 </div>
+                <CopilotPreparation lang={lang} />
               </>
             )}
             {journey === "responsibility" && (
