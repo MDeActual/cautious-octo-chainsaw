@@ -1012,3 +1012,19 @@
     grid-template-columns: 1fr;
   }
 }
+.sp-self-check { margin-top: 24px; }
+.sp-self-question {
+  border: 0;
+  border-top: 1px solid var(--line);
+  margin: 20px 0 0;
+  padding: 14px 0 0;
+  min-width: 0;
+}
+.sp-self-question legend { font-weight: 600; padding-right: 8px; font-size: 14px; }
+.sp-self-options { display: flex; flex-wrap: wrap; gap: 8px 16px; }
+.sp-self-options label {
+  display: inline-flex; align-items: center; min-height: 44px; gap: 8px;
+  cursor: pointer; font-size: 14px;
+}
+.sp-self-options input { width: 18px; height: 18px; accent-color: #245e4b; }
+.sp-self-result { margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--line); }

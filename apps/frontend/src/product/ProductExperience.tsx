@@ -11,6 +11,7 @@ import {
 import "./product.css";
 import TeiScenario from "./TeiScenario";
 import CopilotPreparation from "./CopilotPreparation";
+import SelfCheck from "./SelfCheck";
 
 interface Props {
   configured?: boolean;
@@ -435,6 +436,7 @@ export default function ProductExperience({
                           )}{" "}
                           ↗
                         </button>
+                        <p><a href="#self-check-heading" className="sp-text-link">{t("Start with a self-check instead", "Commencer plutôt par une autoévaluation")} ↓</a></p>
                         {!configured && (
                           <p className="sp-notice">
                             {t(
@@ -611,6 +613,7 @@ export default function ProductExperience({
                     </a>
                   </aside>
                 </div>
+                <SelfCheck lang={lang} />
                 <CopilotPreparation lang={lang} />
               </>
             )}
